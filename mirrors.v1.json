@@ -1,0 +1,61 @@
+{
+  "data": {
+    "schema": 1,
+    "revision": 1,
+    "refreshHours": 6,
+    "sources": [],
+    "mirrors": {
+      "primary": {
+        "baseUrl": "https://files.timesavervfx.com/",
+        "enabled": true,
+        "private": true
+      },
+      "website": {
+        "baseUrl": "https://timesavervfx.com/",
+        "enabled": true,
+        "private": false
+      }
+    },
+    "routes": {
+      "updates": [
+        "primary"
+      ],
+      "archives": [
+        "primary"
+      ],
+      "activation": [
+        "primary"
+      ],
+      "nodes": [
+        "primary"
+      ],
+      "lessons": [
+        "primary"
+      ],
+      "videos": [
+        "primary"
+      ],
+      "covers": [
+        "primary"
+      ],
+      "krita": [
+        "primary"
+      ],
+      "workflows": [
+        "primary"
+      ],
+      "showcase": [
+        "primary"
+      ],
+      "site": [
+        "website"
+      ]
+    }
+  },
+  "key": {
+    "revision": 1,
+    "publicKey": "kwZWvLGRrs9LTOZrCqVMQs6rLXlBDinkKNbqfo/9Anw="
+  },
+  "certificate": "+rmjrFC1AGs0hDL+Iax8DozFeLSXQfFhy1reg0c5cAqlxDyV3wxWOboqEV3N0zGpsBt1nZKJbM/zL91PFLJGAg==",
+  "signature": "GPURD2pptRgUNUOjukkmnfedL8eDtz4ZdeFrUeiZMlPEVFQLGlJGiiiEjieiJeDTfievutFVre33mGHmkic0Bw=="
+}
